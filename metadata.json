@@ -1,0 +1,8 @@
+
+{
+  "name": "A-Mart: Cyber-Anime Collective",
+  "description": "The underground nexus for cyber-grade apparel and tech. Featuring A-Live, your personal netrunner shopping assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
